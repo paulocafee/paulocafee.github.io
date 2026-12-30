@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:28:47.345Z",
+  "generated_at": "2026-12-30T04:27:29.159Z",
   "repos": [
     {
       "name": "agenda-pokemon",
@@ -97,16 +97,16 @@
       "description": "Desktop app for Windows and MacOS to control Magic Home LEDs.",
       "html_url": "https://github.com/paulocafee/magic-home-desktop",
       "languages_url": "https://api.github.com/repos/paulocafee/magic-home-desktop/languages",
-      "language": "TypeScript",
+      "language": "Vue",
       "stargazers_count": 1,
       "languages": [
-        "TypeScript",
         "Vue",
+        "TypeScript",
         "JavaScript",
         "HTML",
         "Shell"
       ],
-      "updated_at": "2026-10-15T00:10:58Z"
+      "updated_at": "2026-12-30T03:34:43Z"
     },
     {
       "name": "paulocafee",
